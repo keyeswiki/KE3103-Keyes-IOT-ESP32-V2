@@ -1,3 +1,16 @@
+.. note::
+    文档提供多种语言版本
+        * |English|
+        * |Chinese|
+
+.. |English| raw:: html
+
+  <a href="https://www.keyesrobot.com/projects/KE3103/en/latest/" target="_blank">English</a>
+
+.. |Chinese| raw:: html
+
+  <a href="https://www.keyesrobot.com/projects/KE3103/zh-cn/latest/" target="_blank">Chinese</a>
+
 
 .. toctree::
    :maxdepth: 3
